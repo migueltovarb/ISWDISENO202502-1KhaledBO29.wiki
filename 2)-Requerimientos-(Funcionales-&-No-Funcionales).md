@@ -1,6 +1,6 @@
-## 3. Requerimientos del Sistema
+## 2. Requerimientos del Sistema
 
-### 3.1 Requerimientos Funcionales (RF)
+### 2.1 Requerimientos Funcionales (RF)
 
 | **ID** | **Nombre**                              | **Descripción** |
 |--------|-----------------------------------------|-----------------|
@@ -18,7 +18,7 @@
 
 ---
 
-### 3.2 Requerimientos No Funcionales (RNF)
+### 2.2 Requerimientos No Funcionales (RNF)
 
 | **ID** | **Nombre**                              | **Descripción** |
 |--------|-----------------------------------------|-----------------|
