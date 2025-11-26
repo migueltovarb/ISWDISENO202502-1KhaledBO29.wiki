@@ -1,4 +1,4 @@
-# 8.1 Seguridad 
+# 9.1 Seguridad 
 
 - **JWT:** El sistema usa tokens JWT para autenticar al usuario. Cada solicitud debe incluir `Authorization: Bearer <token>`.
 - **Roles:**  
@@ -11,7 +11,7 @@
 
 ---
 
-# 8.2 Backend 
+# 9.2 Backend 
 
 - **Excepciones globales:** `@ControllerAdvice` estandariza los mensajes de error.
 - **DTOs:** Se usan para comunicar datos con el frontend sin exponer entidades internas.
@@ -21,7 +21,7 @@
 
 ---
 
-# 8.3 Frontend 
+# 9.3 Frontend 
 
 - **Componentes modulares:** Formularios, tablas y contenedores reutilizables facilitan mantenimiento.
 - **Zustand:** Maneja el estado global (usuario, token, reservas) de forma simple y eficiente.
