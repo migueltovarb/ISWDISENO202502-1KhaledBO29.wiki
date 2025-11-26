@@ -1,1 +1,1 @@
-<img width="1173" height="880" alt="Untitled diagram-2025-11-24-210655" src="https://github.com/user-attachments/assets/d8d6d687-d4e3-4cb5-88c7-4903d027cf12" />
+![WhatsApp Image 2025-11-26 at 11 59 23 AM](https://github.com/user-attachments/assets/aed797b4-3175-4e1b-8285-f0b92ade7985)
