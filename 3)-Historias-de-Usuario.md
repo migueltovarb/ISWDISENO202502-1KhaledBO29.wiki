@@ -3,8 +3,13 @@
 ## 3.1 Historias de Usuario Detalladas
 
 # HU001 – Inicio de sesión del estudiante
-
-
+| **Campo**          | **Detalle** |
+|--------------------|-------------|
+| **Identificador**  | HU001 |
+| **Nombre**         | Inicio de sesión del estudiante |
+| **Descripción**    | Como **estudiante**, quiero iniciar sesión con mis credenciales institucionales para acceder al sistema y utilizar las funciones de reserva y consulta. |
+| **Criterios de aceptación** | - El campo email no puede estar vacío.<br>- El campo contraseña no puede estar vacío.<br>- El sistema valida las credenciales contra la base de datos al presionar “Iniciar sesión”.<br>- Si las credenciales son incorrectas, se muestra el mensaje: *“Credenciales inválidas”.*<br>- Si son correctas, el sistema redirige al panel del estudiante. |
+| **Mockup**         | *Pendiente* |
 
 
 # HU002 – Consulta de salas disponibles
