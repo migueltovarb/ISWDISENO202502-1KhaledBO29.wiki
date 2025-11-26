@@ -109,7 +109,7 @@ El sistema está diseñado bajo una **arquitectura web moderna**, orientada a ga
 
 En conjunto, el SRSE contribuye a **optimizar el uso de las salas de estudio**, reducir conflictos de asignación y ofrecer una experiencia más organizada y transparente tanto para estudiantes como para el personal administrativo.
 
-# 9.1 Seguridad 
+# Seguridad 
 
 - **JWT:** El sistema usa tokens JWT para autenticar al usuario. Cada solicitud debe incluir `Authorization: Bearer <token>`.
 - **Roles:**  
@@ -122,7 +122,7 @@ En conjunto, el SRSE contribuye a **optimizar el uso de las salas de estudio**, 
 
 ---
 
-# 9.2 Backend 
+# Backend 
 
 - **Excepciones globales:** `@ControllerAdvice` estandariza los mensajes de error.
 - **DTOs:** Se usan para comunicar datos con el frontend sin exponer entidades internas.
@@ -132,7 +132,7 @@ En conjunto, el SRSE contribuye a **optimizar el uso de las salas de estudio**, 
 
 ---
 
-# 9.3 Frontend 
+# Frontend 
 
 - **Componentes modulares:** Formularios, tablas y contenedores reutilizables facilitan mantenimiento.
 - **Zustand:** Maneja el estado global (usuario, token, reservas) de forma simple y eficiente.
