@@ -109,3 +109,9 @@ El sistema está diseñado bajo una **arquitectura web moderna**, orientada a ga
 
 En conjunto, el SRSE contribuye a **optimizar el uso de las salas de estudio**, reducir conflictos de asignación y ofrecer una experiencia más organizada y transparente tanto para estudiantes como para el personal administrativo.
 
+
+## Autor
+
+**Nombre:** Khaled Santiago Benavides Obando  
+**Email:** *[khaled.benavides@campusucc.edu.co]* 
+**ID:** *885768*  
