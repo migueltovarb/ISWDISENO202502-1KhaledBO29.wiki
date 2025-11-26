@@ -1,34 +1,37 @@
 ## 2. Requerimientos del Sistema
 
-### 2.1 Requerimientos Funcionales (RF)
 
-| **ID** | **Nombre**                              | **Descripción** |
-|--------|-----------------------------------------|-----------------|
-| RF01   | Gestionar salas                         | Crear, editar, desactivar y administrar salas de estudio con datos como nombre, capacidad y recursos. |
-| RF02   | Gestionar usuarios                      | Registrar usuarios, iniciar sesión y asignar roles (ESTUDIANTE, ADMINISTRADOR, BIBLIOTECARIO). |
-| RF03   | Consultar disponibilidad de salas       | Listar disponibilidad de salas filtrando por fecha, hora, capacidad y recursos. |
-| RF04   | Realizar reservas por franjas horarias  | Permitir a los estudiantes reservar salas en horarios disponibles. |
-| RF05   | Cancelar o modificar reservas           | Permitir cancelar o modificar reservas activas dentro de las políticas definidas. |
-| RF06   | Enviar recordatorios                    | Enviar recordatorios automáticos previos a la reserva (correo/notificación). |
-| RF07   | Check-in y no-show                      | Permitir realizar check-in y marcar automáticamente no-show si el estudiante no se presenta. |
-| RF08   | Bloquear usuarios con sanciones         | Restringir nuevas reservas a usuarios con sanciones o múltiples no-shows. |
-| RF09   | Generar reportes de uso y ocupación     | Generar reportes de uso de salas, ocupación y estadísticas por usuario. |
-| RF10   | Administrar políticas del sistema       | Configurar reglas como duración máxima, límites diarios y sanciones. |
-| RF11   | Registrar auditoría de cambios          | Registrar acciones administrativas críticas en un log de auditoría. |
+| ID      | Nombre                   | Descripción                                                     |
+|---------|---------------------------|-----------------------------------------------------------------|
+| RF01  | Crear salas               | Crear nuevas salas de estudio.                                 |
+| RF02  | Editar salas              | Editar datos de salas existentes.                              |
+| RF03  | Desactivar salas          | Desactivar salas temporal o permanentemente.                   |
+| RF04  | Registrar información     | Registrar nombre, capacidad y recursos.                        |
+| RF05  | Asignar recursos          | Asignar recursos especiales (TV, proyector, tableros, etc.).   |
+| RF06  | Consultar salas           | Consultar el listado general de salas.                         |
+| RF07  | Registrar usuarios        | Registrar nuevos usuarios.                                |
+| RF08  | Iniciar sesión            | Acceso mediante credenciales válidas.                     |
+| RF09  | Recuperar contraseña      | Recuperar acceso mediante correo.                         |
+| RF010  | Asignar roles             | Asignar roles: Estudiante, Administrador, Bibliotecario.  |
+| RF011  | Editar perfil             | Editar datos personales del usuario.                      |
+| RF012  | Desactivar usuarios       | Desactivar cuentas de usuario.                            |
+| RF013  | Filtrar por fecha         | Buscar salas por fecha específica.            |
+| RF014  | Filtrar por hora          | Filtrar disponibilidad según horario.         |
+| RF015  | Filtrar por capacidad     | Seleccionar salas según cantidad de personas. |
+| RF016  | Filtrar por recursos      | Filtrar según recursos disponibles.           |
+| RF017  | Disponibilidad en tiempo real | Mostrar disponibilidad actualizada.      |
+| RF018  | Seleccionar sala          | Elegir una sala disponible.                      |
+| RF019  | Elegir franja horaria     | Seleccionar el horario deseado.                  |
+| RF020  | Validar disponibilidad    | Verificar disponibilidad antes de confirmar.     |
+| RF021  | Confirmar reserva         | Confirmar la creación de la reserva.             |
+| RF022  | Registrar historial       | Registrar la reserva en el historial del usuario.|
+| RF023  | Cancelar reserva          | Cancelar reservas activas.                                       |
+| RF024  | Modificar reserva         | Cambiar fecha u hora de la reserva.                              |
+| RF025  | Validar políticas         | Validar tiempo mínimo de anticipación según reglas del sistema.  |
+| RF026  | Notificar cambios         | Enviar notificaciones de cambios o cancelaciones.                |
+| RF027  | Recordatorio por correo   | Enviar recordatorio por e-mail.                       |
+| RF028  | Notificación interna      | Enviar notificación dentro de la plataforma.          |
+| RF029  | Configurar tiempos        | Ajustar el tiempo previo del recordatorio.            |
+| RF030  | Check-in manual                | Permitir check-in desde la plataforma.                   |
 
----
 
-### 2.2 Requerimientos No Funcionales (RNF)
-
-| **ID** | **Nombre**                              | **Descripción** |
-|--------|-----------------------------------------|-----------------|
-| RNF01  | Rendimiento en operaciones críticas     | p95 < 800 ms para login, consulta de disponibilidad, creación, modificación y cancelación de reservas y check-in. |
-| RNF02  | Disponibilidad del sistema              | Disponibilidad mínima del 99.5% anual, excluyendo mantenimiento planificado. |
-| RNF03  | Escalabilidad                           | Soportar al menos 10,000 reservas mensuales sin degradación significativa. |
-| RNF04  | Seguridad y control de acceso           | Uso de HTTPS, contraseñas hasheadas y control de acceso por roles (RBAC). |
-| RNF05  | Observabilidad y monitoreo              | Métricas, logs estructurados y trazas distribuidas para diagnóstico. |
-| RNF06  | Despliegue en contenedores              | Empaquetar la aplicación en contenedores (Docker) con configuración por variables de entorno. |
-| RNF07  | Interfaz accesible y responsiva         | UI usable en móvil, tablet y escritorio, cumpliendo lineamientos básicos de accesibilidad. |
-| RNF08  | Buenas prácticas de datos               | Políticas de retención, backups periódicos y anonimización cuando aplique. |
-
----
