@@ -1,6 +1,6 @@
-3. Historias de Usuario
+2. Historias de Usuario
 
-## 3.1 Historias de Usuario Detalladas
+## 2.1 Historias de Usuario Detalladas
 
 # HU001 – Inicio de sesión del estudiante
 | **Campo**          | **Detalle** |
