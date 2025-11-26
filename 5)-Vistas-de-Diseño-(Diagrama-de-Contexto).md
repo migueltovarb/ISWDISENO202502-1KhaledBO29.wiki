@@ -1,1 +1,1 @@
-![Diagrama de Clases](https://github.com/user-attachments/assets/05482354-33ba-4726-8bd1-1220b201122d)
+![WhatsApp Image 2025-11-26 at 11 50 05 AM](https://github.com/user-attachments/assets/5be97114-5240-4939-9f6d-f6c2c58acf16)
